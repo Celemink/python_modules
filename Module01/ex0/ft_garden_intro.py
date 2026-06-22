@@ -12,5 +12,6 @@ def ft_garden_intro() -> None:
 def main():
     ft_garden_intro()
 
+
 if __name__ == "__main__":
     main()

@@ -5,13 +5,17 @@ class Plant():
         self.age = age
 
     def show(self) -> None:
-        print("=== Garden Plant Registry ===\n")
-        print(f"{self.name}: {self.height}cm {self.age} days old")
+        print(f"{self.name}: {self.height}cm, {self.age} days old")
 
 
 def main():
-    plant1 = Plant("Rose", 23, 30)
+    print("=== Garden Plant Registry ===\n")
+    plant1 = Plant("Rose", 25, 30)
+    plant2 = Plant("Sunflower", 80, 45)
+    plant3 = Plant("Cactus", 15, 120)
     plant1.show()
+    plant2.show()
+    plant3.show()
 
 
 if __name__ == "__main__":
